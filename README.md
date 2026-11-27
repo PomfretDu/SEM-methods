@@ -2,6 +2,6 @@
 
 提供两个工具
 
-1.在SEM图中测量边长并统计
+1.在SEM图中测量边长并统计sem_measure.py
 
-2.统计SEM粒子形状种类
+2.统计SEM粒子形状种类sem_annotator.py
